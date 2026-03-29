@@ -1,0 +1,13 @@
+Given:
+* Plant type: {plant}
+* Status: Ready for Harvest
+* Location (City/Area): {location}
+
+Return:
+* Harvest best practices (when/how to cut/pluck)
+* 2-3 potential local selling opportunities or platforms (farmers markets, local grocers, community boards)
+* Packaging or storage tips
+
+Rules:
+* Focus on urban gardening scale (small to medium yields)
+* No misleading guarantees about price or sales

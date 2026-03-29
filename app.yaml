@@ -1,0 +1,10 @@
+runtime: nodejs20
+env: standard
+
+# GCP looks for 'npm start' in package.json by default.
+# Ensure your environment variables are configured securely via GCP secrets manager
+# OR manually replace the stub strings here if deploying immediately.
+
+env_variables:
+  GROQ_API_KEY: "replace_with_your_groq_key"
+  HF_ACCESS_TOKEN: "replace_with_your_huggingface_token"

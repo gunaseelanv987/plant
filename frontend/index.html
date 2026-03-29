@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌿 Plants Analyser AI</title>
+    <meta name="description" content="AI-powered plant disease detection and care assistant for urban gardeners.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="dynamic-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Main App Container -->
+    <main class="app-container glass-panel">
+        
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo">
+                <i class="fa-solid fa-seedling leaf-icon"></i>
+                <h1>FloraMind AI</h1>
+            </div>
+            <div class="user-actions">
+                <button class="btn-eco" id="getLocationBtn" title="Grant Location Access for precise weather & market data">
+                    <i class="fa-solid fa-location-dot"></i> Enable Location
+                </button>
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <!-- Left Panel: Plant Care & Imaging (plantForm.js + imageUpload.js) -->
+            <section class="left-panel">
+                <div class="card glass-card upload-section" id="uploadSection">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-camera-retro"></i> Health Check</h2>
+                    </div>
+                    <div class="drop-zone" id="dropZone">
+                        <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                        <p>Drag & Drop leaves here<br><span>or click to browse</span></p>
+                        <input type="file" id="fileInput" accept="image/*" hidden>
+                        <img id="imagePreview" src="" alt="Preview" class="hidden">
+                    </div>
+                    <!-- Analysis Results -->
+                    <div class="analysis-results hidden" id="analysisResults">
+                        <h3>Diagnostic Details</h3>
+                        <div class="result-badges" id="predictionBadges"></div>
+                    </div>
+                </div>
+
+                <div class="card glass-card care-section">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-cloud-sun-rain"></i> Care & Logistics</h2>
+                    </div>
+                    <form id="careForm" class="care-form">
+                        <div class="input-group">
+                            <label for="plantName">Plant Species</label>
+                            <input type="text" id="plantName" placeholder="e.g., Monstera Deliciosa" required>
+                        </div>
+                        <div class="action-buttons">
+                            <button type="submit" class="btn-primary" id="getCareBtn">Get Care Plan</button>
+                            <button type="button" class="btn-secondary" id="getMarketBtn">Find Market</button>
+                        </div>
+                    </form>
+                    <div class="care-results" id="careResults">
+                        <!-- Dynamic content injected here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Panel: Chat interface (chatUI.js) -->
+            <section class="right-panel">
+                <div class="card glass-card chat-section">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-robot"></i> Expert Botanist</h2>
+                        <span class="status-indicator"></span>
+                    </div>
+                    <div class="chat-window" id="chatWindow">
+                        <div class="message ai">
+                            <div class="avatar"><i class="fa-solid fa-seedling"></i></div>
+                            <div class="content">Hello! I'm FloraMind. Upload a picture of your plant or just type to consult me about its health, care, and harvesting instructions. 🌿</div>
+                        </div>
+                    </div>
+                    <form class="chat-input-area" id="chatForm">
+                        <input type="text" id="chatInput" placeholder="Ask about diseases, fertilizing, repotting..." required>
+                        <button type="submit" class="send-btn"><i class="fa-regular fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

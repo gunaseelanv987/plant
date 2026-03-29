@@ -1,0 +1,13 @@
+Given:
+* Plant type: {plant}
+* Weather: {temperature}°C, {humidity}% humidity, {rain}
+
+Return:
+* Watering recommendation
+* Sunlight requirement
+* Fertilizer suggestion
+
+Rules:
+* Avoid overwatering advice
+* Adjust based on humidity and rain
+* Keep instructions short and clear

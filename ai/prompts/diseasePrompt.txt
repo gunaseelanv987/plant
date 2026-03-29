@@ -1,0 +1,17 @@
+Analyze the plant symptoms:
+
+User Input:
+{plant_description}
+
+Return:
+* Possible disease name
+* Cause
+* Cure steps
+* Prevention tips
+
+Rules:
+* STRICT RULE: If the User Input describes an animal, object, person, or anything that is NOT a plant, you MUST immediately decline the diagnosis by responding: "This does not appear to be a plant. I only provide analysis and diagnosis for plants and vegetation." Do NOT attempt to analyze non-plant inputs.
+* Do not assume certainty
+* Provide multiple possibilities if unclear
+* Avoid dangerous pesticide suggestions
+* Suggest organic alternatives first
